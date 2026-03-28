@@ -1,0 +1,13 @@
+[project]
+name = "glossary-maker"
+version = "1.0.0"
+description = "Extract word definitions from books using WordNet"
+requires-python = ">=3.8"
+dependencies = [
+    "nltk>=3.8",
+    "pymupdf>=1.23",
+    "ebooklib>=0.17",
+]
+
+[project.scripts]
+glossary-maker = "glossary_maker:main"
